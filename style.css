@@ -1,0 +1,291 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("bg.jpeg");
+  background-size: cover;       /* makes it fit the screen */
+  background-position: center;  /* centers the image */
+  background-repeat: no-repeat; /* no repeating */
+  height: 100vh; 
+}
+
+/* index.html */
+.music-sticker img {
+    width: 200px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 350px;
+    right: 200px;
+    transform: rotate(340deg); 
+}
+.image-sticker img{
+    width: 400px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 200px;
+    right: 1100px;
+    transform: rotate(20deg); 
+}
+.ts {
+     width: 400px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 160px;
+    right: 550px;
+    transform: rotate(90deg); 
+}
+
+.letter {
+ width: 400px;   /* make smaller or bigger */
+    height: auto;
+    position: fixed;
+    bottom: -100px;
+    right: 450px;
+    
+}
+
+.sticker1{
+ width: 200px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 600px;
+    right: 300px;
+    transform: rotate(0deg); 
+}
+
+.sticker2{
+ width: 100px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 450px;
+    right: 1000px;
+    transform: rotate(0deg); 
+}
+
+.sticker3{
+ width: 200px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 600px;
+    right: 600px;
+    transform: rotate(0deg); 
+}
+
+
+.sticker4{
+ width: 300px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 60px;
+    right: 1000px;
+    transform: rotate(340deg); 
+}
+
+/* images.html */
+.image-sticker1 {
+    width: 100px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 60px;
+    right: 1000px;
+    transform: rotate(380deg); 
+}
+
+.image-sticker2 {
+    width: 150px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 480px;
+    right: 100px;
+    transform: rotate(380deg); 
+}
+
+.image-sticker3 {
+    width: 300px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 600px;
+    right: 300px;
+    transform: rotate(350deg); 
+}
+.image-sticker4 {
+    width: 180px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 550px;
+    right: 670px;
+    transform: rotate(380deg); 
+}
+
+.image-sticker5 {
+    width: 180px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 500px;
+    right: 950px;
+    transform: rotate(0deg); 
+}
+
+.image-sticker6 {
+    width: 200px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 190px;
+    right: 160px;
+    transform: rotate(300deg); 
+}
+
+.image-sticker7 {
+    width: 230px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 50px;
+    right: 460px;
+    transform: rotate(10deg); 
+}
+
+.image-sticker8 {
+    width: 200px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 200px;
+    right: 1200px;
+    transform: rotate(340deg); 
+}
+
+.image-sticker9 {
+    width: 180px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 60px;
+    right: 750px;
+    transform: rotate(350deg); 
+}
+
+.image-sticker10 {
+    width: 180px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 20px;
+    right: 1000px;
+    transform: rotate(380deg); 
+}
+
+.textstiker {
+     width: 500px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 300px;
+    right: 500px;
+    transform: rotate(350deg); 
+}
+
+
+
+
+
+/* music.html */
+.music-sticker1{
+    width: 200px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 200px;
+    right: 200px;
+    transform: rotate(20deg); 
+}
+
+.music-sticker2{
+    width: 180px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 200px;
+    right: 1200px;
+    transform: rotate(340deg); 
+}
+
+.music-sticker4{
+    width: 180px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 500px;
+    right: 1000px;
+    transform: rotate(340deg); 
+}
+
+.music-sticker3{
+    width: 300px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 600px;
+    right: 150px;
+    transform: rotate(30deg); 
+}
+.playlist {
+    width: 350px;
+    background: rgba(90, 30, 30, 1);
+    padding: 25px;
+    border-radius: 20px;
+    margin: 40px auto;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.playlist h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.playlist ul {
+    list-style: none;
+    padding: 0;
+}
+
+.playlist li {
+    background: rgba(255,255,255,0.15);
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.playlist a {
+    text-decoration: none;
+    background: white;
+    color: #5a1a14;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+.lt {
+     width: 550px;   /* make smaller or bigger */
+    height: auto;   /* keeps proportions */
+    border-radius: 12px;
+    position: fixed;
+    bottom: 50px;
+    right: 450px;
+}
